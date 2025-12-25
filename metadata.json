@@ -1,0 +1,8 @@
+
+{
+  "name": "Arix Signature Interactive Christmas Tree",
+  "description": "A luxury 3D interactive Christmas tree experience with an emerald and gold theme, powered by Gemini AI for personalized festive guidance.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
